@@ -54,7 +54,7 @@ URLExtract – Link detection
 
 Emoji – Emoji frequency analysis
 
-⚙️ How It Works
+ How It Works
 
 Export a WhatsApp chat as a .txt file (without media).
 
